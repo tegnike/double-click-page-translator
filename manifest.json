@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Double Click Page Translator",
+  "version": "0.1.0",
+  "description": "Double left-click an empty/non-control area to translate the visible page text into Japanese, then double-click again to restore it.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://translate.googleapis.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}

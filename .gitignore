@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+
+# Editor and local workspace files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+
+# Build and package outputs
+dist/
+build/
+web-ext-artifacts/
+*.zip
+*.crx
+*.pem
+
+# Logs and caches
+*.log
+.cache/
+.parcel-cache/
+.turbo/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
